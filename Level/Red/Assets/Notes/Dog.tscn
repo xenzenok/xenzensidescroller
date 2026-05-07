@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://dtg50eka7mfnv"]
+
+[ext_resource type="Texture2D" uid="uid://c6u6bs43y2sdo" path="res://Level/Red/Assets/demondogs1.png" id="1_8tomm"]
+[ext_resource type="Script" uid="uid://dphturs4lppe" path="res://Level/Red/Assets/Notes/dog.gd" id="1_hv3c5"]
+[ext_resource type="Texture2D" uid="uid://bq1i0e1ayn6vl" path="res://Level/Red/Assets/demondogs2.png" id="2_hv3c5"]
+[ext_resource type="Texture2D" uid="uid://cj667f13yusyy" path="res://Level/Red/Assets/demondogs3.png" id="3_4jlst"]
+[ext_resource type="AudioStream" uid="uid://bwmspj3ei7w5n" path="res://Audio/SFX/pianopress.mp3" id="5_4jlst"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6tbcb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8tomm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_hv3c5")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 6.0,
+"texture": ExtResource("3_4jlst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_hv3c5")
+}],
+"loop": false,
+"name": &"note",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bjn5d"]
+size = Vector2(437, 140)
+
+[node name="Dog" type="Area2D" unique_id=2083445280]
+script = ExtResource("1_hv3c5")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1429613944]
+position = Vector2(-33.5, -24)
+scale = Vector2(2.046875, 1.75)
+sprite_frames = SubResource("SpriteFrames_6tbcb")
+animation = &"idle"
+
+[node name="RangeArea" type="Area2D" parent="." unique_id=1738002650]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RangeArea" unique_id=925602005]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=219140799]
+position = Vector2(-33, -10)
+shape = SubResource("RectangleShape2D_bjn5d")
+
+[node name="SFX" type="AudioStreamPlayer2D" parent="." unique_id=1367726304]
+stream = ExtResource("5_4jlst")
+volume_db = -22.119
+
+[connection signal="body_entered" from="." to="." method="_on_range_entered"]

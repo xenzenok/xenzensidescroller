@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dcmeyl8imclm5"]
+
+[ext_resource type="Script" uid="uid://bbfv5n337nral" path="res://Main/Scripts/PauseMenu.gd" id="1_hcoq1"]
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=1460657058]
+script = ExtResource("1_hcoq1")
+
+[node name="Panel" type="Panel" parent="." unique_id=1297480273]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=686352021]
+layout_mode = 0
+offset_left = 412.0
+offset_top = 280.0
+offset_right = 723.0
+offset_bottom = 430.0
+
+[node name="ResumeButton" type="Button" parent="Panel/VBoxContainer" unique_id=1225773112]
+layout_mode = 2
+text = "Resume"
+
+[node name="ExitButton" type="Button" parent="Panel/VBoxContainer" unique_id=742536612]
+layout_mode = 2
+text = "Exit"

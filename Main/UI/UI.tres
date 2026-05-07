@@ -1,0 +1,6 @@
+[gd_resource type="Theme" format=3 uid="uid://obledrs2q4n5"]
+
+[ext_resource type="FontFile" uid="uid://dw1pdx3016xp" path="res://Main/UI/PixelOperator.ttf" id="1_2uw0u"]
+
+[resource]
+default_font = ExtResource("1_2uw0u")

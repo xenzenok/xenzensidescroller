@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://db2sx0lgw7rvy"]
+
+[ext_resource type="Texture2D" uid="uid://bdyhlq5j46qif" path="res://assets/ground.png" id="1_errlg"]
+[ext_resource type="PackedScene" uid="uid://du4cncvhy30cg" path="res://scenes/Blob.tscn" id="2_bl13t"]
+[ext_resource type="Texture2D" uid="uid://d2ck8l86xxye2" path="res://assets/bg.png" id="3_iyx0m"]
+[ext_resource type="Texture2D" uid="uid://jdjvmjt51wpw" path="res://assets/bar.png" id="4_74lek"]
+[ext_resource type="Script" uid="uid://b22pld0c2h0hn" path="res://scripts/platform.gd" id="4_j5jx5"]
+[ext_resource type="PackedScene" uid="uid://co4ehe1fmqinv" path="res://scenes/coin.tscn" id="6_lpvoh"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_bl13t"]
+normal = Vector2(-0.006535808, -0.99997866)
+distance = 3.0195436
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j5jx5"]
+size = Vector2(128, 16)
+
+[node name="Test" type="Node2D" unique_id=1872233034]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1814933511]
+position = Vector2(15, 672)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=427390050]
+shape = SubResource("WorldBoundaryShape2D_bl13t")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1240371100]
+texture = ExtResource("1_errlg")
+
+[node name="Blob" parent="." unique_id=1101487607 instance=ExtResource("2_bl13t")]
+z_index = 2
+position = Vector2(27, 641)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=653418017]
+position = Vector2(29, 556)
+texture = ExtResource("3_iyx0m")
+
+[node name="platform" type="AnimatableBody2D" parent="." unique_id=1197681876]
+z_index = 1
+position = Vector2(176, 605)
+script = ExtResource("4_j5jx5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform" unique_id=1584664908]
+z_index = 1
+position = Vector2(-16, 0)
+shape = SubResource("RectangleShape2D_j5jx5")
+
+[node name="Sprite2D2" type="Sprite2D" parent="platform" unique_id=1959324482]
+z_index = 1
+texture = ExtResource("4_74lek")
+
+[node name="Coin" parent="." unique_id=884994055 instance=ExtResource("6_lpvoh")]
+z_index = 1
+position = Vector2(387, 524)

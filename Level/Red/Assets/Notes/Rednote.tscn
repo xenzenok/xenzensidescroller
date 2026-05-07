@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://dvvnth20d17nn"]
+
+[ext_resource type="Script" uid="uid://bvg8ygpwxpvi5" path="res://Level/Red/Assets/Notes/note.gd" id="1_epjom"]
+[ext_resource type="Texture2D" uid="uid://ct5a1ko8stp63" path="res://Level/Red/Assets/rednote1.png" id="2_i8hyb"]
+[ext_resource type="Texture2D" uid="uid://cjc3jtl0g708b" path="res://Level/Red/Assets/rednote2.png" id="3_wercn"]
+[ext_resource type="Texture2D" uid="uid://btgicirqfwhoi" path="res://Level/Red/Assets/rednote3.png" id="4_63bqq"]
+[ext_resource type="Texture2D" uid="uid://bntlabi3vu8x5" path="res://Level/Red/Assets/rednote4.png" id="5_tjw0q"]
+[ext_resource type="Texture2D" uid="uid://5m3c2t5rexki" path="res://Level/Red/Assets/rednote5.png" id="6_jxbyo"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1ikuy"]
+radius = 16.03122
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_epjom"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_i8hyb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wercn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_63bqq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tjw0q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_jxbyo")
+}],
+"loop": false,
+"name": &"disappear",
+"speed": 13.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_i8hyb")
+}],
+"loop": true,
+"name": &"existing",
+"speed": 5.0
+}]
+
+[node name="Rednote" type="Area2D" unique_id=884994055]
+script = ExtResource("1_epjom")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=279491946]
+position = Vector2(-4, 12)
+shape = SubResource("CircleShape2D_1ikuy")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1481061738]
+sprite_frames = SubResource("SpriteFrames_epjom")
+animation = &"disappear"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

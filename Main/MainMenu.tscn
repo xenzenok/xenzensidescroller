@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bumj04sjdyexv"]
+
+[ext_resource type="Texture2D" uid="uid://dtfb8mp4wt2mh" path="res://Main/bg.png" id="1_dkeq4"]
+[ext_resource type="Script" uid="uid://bhwra2sj6eytt" path="res://Main/Scripts/MainMenu.gd" id="1_iolw8"]
+[ext_resource type="Theme" uid="uid://obledrs2q4n5" path="res://Main/UI/UI.tres" id="2_28b7y"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_iolw8"]
+font_size = 60
+
+[node name="MainMenu" type="Control" unique_id=631324547]
+layout_mode = 3
+anchors_preset = 0
+theme = ExtResource("2_28b7y")
+script = ExtResource("1_iolw8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=531018584]
+position = Vector2(577, 324.25)
+scale = Vector2(0.7486979, 0.6264648)
+texture = ExtResource("1_dkeq4")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=786405868]
+layout_mode = 0
+offset_left = 356.0
+offset_top = 182.0
+offset_right = 784.0
+offset_bottom = 629.0
+theme = ExtResource("2_28b7y")
+
+[node name="StartButton" type="Button" parent="VBoxContainer" unique_id=1526836861]
+layout_mode = 2
+text = "Start Game"
+
+[node name="LoadButton" type="Button" parent="VBoxContainer" unique_id=74088806]
+layout_mode = 2
+text = "Load Game"
+
+[node name="AchievementsButton" type="Button" parent="VBoxContainer" unique_id=1548197041]
+layout_mode = 2
+text = "Achievements"
+
+[node name="SettingsButton" type="Button" parent="VBoxContainer" unique_id=1291380592]
+layout_mode = 2
+text = "Settings"
+
+[node name="ExitButton" type="Button" parent="VBoxContainer" unique_id=2077969705]
+layout_mode = 2
+text = "Exit"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1948879706]
+position = Vector2(582, 321)
+
+[node name="Label" type="Label" parent="." unique_id=99601500]
+layout_mode = 0
+offset_left = 459.0
+offset_top = 78.0
+offset_right = 692.0
+offset_bottom = 139.0
+text = "Main Menu"
+label_settings = SubResource("LabelSettings_iolw8")

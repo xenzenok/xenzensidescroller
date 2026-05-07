@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bocti45hqkv7n"]
+
+[ext_resource type="Script" uid="uid://bpft0r8ga2eue" path="res://Main/Scripts/StartScreen.gd" id="1_8we4o"]
+[ext_resource type="Texture2D" uid="uid://dtfb8mp4wt2mh" path="res://Main/bg.png" id="1_jecte"]
+[ext_resource type="Texture2D" uid="uid://bt8cgjevqles2" path="res://Main/logo.png" id="3_8we4o"]
+[ext_resource type="FontFile" uid="uid://dw1pdx3016xp" path="res://Main/UI/PixelOperator.ttf" id="4_72clf"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_l7h35"]
+font = ExtResource("4_72clf")
+font_size = 20
+
+[node name="StartScreen" type="Control" unique_id=1691166268]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_8we4o")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=454137751]
+position = Vector2(576.5, 325.25)
+scale = Vector2(0.7415365, 0.62451166)
+texture = ExtResource("1_jecte")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1133806888]
+position = Vector2(581, 325)
+limit_left = -7
+limit_top = -5
+limit_right = 1147
+limit_bottom = 645
+
+[node name="Logo" type="TextureRect" parent="." unique_id=1279911016]
+layout_mode = 0
+offset_left = 296.0
+offset_top = 70.0
+offset_right = 866.0
+offset_bottom = 332.0
+texture = ExtResource("3_8we4o")
+
+[node name="PressStart" type="Label" parent="." unique_id=850067561]
+layout_mode = 0
+offset_left = 548.0
+offset_top = 616.0
+offset_right = 641.0
+offset_bottom = 639.0
+text = "Press Start"
+label_settings = SubResource("LabelSettings_l7h35")
+horizontal_alignment = 1
+
+[node name="BlinkTimer" type="Timer" parent="." unique_id=1416147414]
+wait_time = 0.05
+autostart = true
+
+[connection signal="timeout" from="BlinkTimer" to="." method="_on_blink_timer_timeout"]
