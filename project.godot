@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="XENXENSIDESCROLLER"
+config/name="Spectrum Quest"
 run/main_scene="uid://bocti45hqkv7n"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
@@ -23,7 +23,7 @@ Transition="*res://Scripts/transition.gd"
 
 [display]
 
-window/size/borderless=true
+window/size/borderless=false
 window/stretch/mode="viewport"
 window/stretch/scale_mode="integer"
 
