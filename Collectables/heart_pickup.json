@@ -1,0 +1,17 @@
+{
+ "frame_w": 14,
+ "frame_h": 14,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "pulse": {
+   "from": 0,
+   "count": 4,
+   "fps": 6,
+   "loop": true
+  }
+ }
+}

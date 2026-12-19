@@ -15,9 +15,17 @@ run/main_scene="uid://bocti45hqkv7n"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Global="*res://Scripts/global.gd"
+Sfx="*res://Scripts/sfx.gd"
+Transition="*res://Scripts/transition.gd"
+
 [display]
 
 window/size/borderless=true
+window/stretch/mode="viewport"
+window/stretch/scale_mode="integer"
 
 [global_group]
 
@@ -31,13 +39,24 @@ shoot={
 ]
 }
 
+[layer_names]
+
+2d_physics/layer_1="world"
+2d_physics/layer_2="player"
+2d_physics/layer_3="hazard"
+2d_physics/layer_4="pickup"
+2d_physics/layer_5="zone"
+2d_physics/layer_6="projectile"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
 
 [rendering]
 
-textures/canvas_textures/default_texture_filter=3
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+rendering/2d/snap/snap_2d_transforms_to_pixel=true
+rendering/2d/snap/snap_2d_vertices_to_pixel=true

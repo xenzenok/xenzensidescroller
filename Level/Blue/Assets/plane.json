@@ -1,0 +1,33 @@
+{
+ "frame_w": 56,
+ "frame_h": 32,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "up": {
+   "from": 0,
+   "count": 2,
+   "loop": true,
+   "fps": 14
+  },
+  "level": {
+   "from": 2,
+   "count": 2,
+   "loop": true,
+   "fps": 14
+  },
+  "down": {
+   "from": 4,
+   "count": 2,
+   "loop": true,
+   "fps": 14
+  }
+ },
+ "pivot": [
+  28,
+  16
+ ]
+}

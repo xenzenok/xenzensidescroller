@@ -1,0 +1,17 @@
+{
+ "frame_w": 8,
+ "frame_h": 8,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "shine": {
+   "from": 0,
+   "count": 3,
+   "fps": 6,
+   "loop": true
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "frame_w": 16,
+ "frame_h": 16,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "sparkle": {
+   "from": 0,
+   "count": 4,
+   "loop": true,
+   "fps": 8
+  }
+ },
+ "pivot": [
+  8,
+  8
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "frame_w": 20,
+ "frame_h": 10,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "idle": {
+   "from": 0,
+   "count": 2,
+   "fps": 10,
+   "loop": true
+  }
+ }
+}

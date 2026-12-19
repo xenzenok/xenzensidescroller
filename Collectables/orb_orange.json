@@ -1,0 +1,17 @@
+{
+ "frame_w": 16,
+ "frame_h": 16,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "spin": {
+   "from": 0,
+   "count": 4,
+   "fps": 8,
+   "loop": true
+  }
+ }
+}

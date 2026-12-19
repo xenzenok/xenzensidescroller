@@ -1,0 +1,21 @@
+{
+ "frame_w": 48,
+ "frame_h": 56,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "spin": {
+   "from": 0,
+   "count": 6,
+   "fps": 14,
+   "loop": true
+  }
+ },
+ "pivot": [
+  24,
+  52
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "frame_w": 16,
+ "frame_h": 24,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "unlit": {
+   "from": 0,
+   "count": 1,
+   "loop": false,
+   "fps": 1
+  },
+  "lit": {
+   "from": 1,
+   "count": 1,
+   "loop": false,
+   "fps": 1
+  }
+ },
+ "pivot": [
+  8,
+  0
+ ]
+}

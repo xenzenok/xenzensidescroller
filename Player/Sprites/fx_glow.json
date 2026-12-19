@@ -1,0 +1,17 @@
+{
+ "frame_w": 24,
+ "frame_h": 24,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "glow": {
+   "from": 0,
+   "count": 1,
+   "fps": 1,
+   "loop": false
+  }
+ }
+}

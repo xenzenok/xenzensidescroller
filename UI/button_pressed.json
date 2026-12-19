@@ -1,0 +1,23 @@
+{
+ "frame_w": 40,
+ "frame_h": 32,
+ "scale": 2,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "default": {
+   "from": 0,
+   "count": 1,
+   "fps": 1,
+   "loop": false
+  }
+ },
+ "nine_slice": {
+  "left": 8,
+  "right": 8,
+  "top": 8,
+  "bottom": 8
+ }
+}

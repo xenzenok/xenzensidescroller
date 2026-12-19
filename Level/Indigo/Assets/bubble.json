@@ -1,0 +1,21 @@
+{
+ "frame_w": 6,
+ "frame_h": 6,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "rise": {
+   "from": 0,
+   "count": 3,
+   "loop": true,
+   "fps": 8
+  }
+ },
+ "pivot": [
+  3,
+  3
+ ]
+}

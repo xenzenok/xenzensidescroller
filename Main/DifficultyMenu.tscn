@@ -1,50 +1,6 @@
-[gd_scene format=3 uid="uid://cmbqqxxed2qlo"]
+[gd_scene format=3]
 
-[ext_resource type="Theme" uid="uid://obledrs2q4n5" path="res://Main/UI/UI.tres" id="1_vlku0"]
-[ext_resource type="Script" uid="uid://tc0jff53g7af" path="res://Main/Scripts/DifficultyMenu.gd" id="2_1adhl"]
-[ext_resource type="Texture2D" uid="uid://dtfb8mp4wt2mh" path="res://Main/bg.png" id="3_5eq60"]
+[ext_resource type="Script" path="res://Main/Scripts/DifficultyMenu.gd" id="1_difficulty"]
 
-[sub_resource type="LabelSettings" id="LabelSettings_vlku0"]
-font_size = 50
-
-[node name="DifficultyMenu" type="Control" unique_id=130441862]
-layout_mode = 3
-anchors_preset = 0
-theme = ExtResource("1_vlku0")
-script = ExtResource("2_1adhl")
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1160742004]
-position = Vector2(574.25, 327)
-scale = Vector2(0.7496745, 0.63964844)
-texture = ExtResource("3_5eq60")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2015882196]
-layout_mode = 0
-offset_left = 372.0
-offset_top = 192.0
-offset_right = 777.0
-offset_bottom = 449.0
-
-[node name="EasyButton" type="Button" parent="VBoxContainer" unique_id=508633922]
-layout_mode = 2
-text = "Easy"
-
-[node name="MediumButton" type="Button" parent="VBoxContainer" unique_id=1762651374]
-layout_mode = 2
-text = "Medium"
-
-[node name="HardButton" type="Button" parent="VBoxContainer" unique_id=1596110940]
-layout_mode = 2
-text = "Hard"
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=597055276]
-position = Vector2(573, 326)
-
-[node name="Label" type="Label" parent="." unique_id=194693911]
-layout_mode = 0
-offset_left = 418.0
-offset_top = 94.0
-offset_right = 743.0
-offset_bottom = 155.0
-text = "Select Difficulty"
-label_settings = SubResource("LabelSettings_vlku0")
+[node name="DifficultyMenu" type="Control"]
+script = ExtResource("1_difficulty")

@@ -1,0 +1,17 @@
+{
+ "frame_w": 24,
+ "frame_h": 24,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "burst": {
+   "from": 0,
+   "count": 5,
+   "fps": 18,
+   "loop": false
+  }
+ }
+}

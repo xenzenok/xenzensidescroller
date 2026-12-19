@@ -1,0 +1,17 @@
+{
+ "frame_w": 3,
+ "frame_h": 3,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "glow": {
+   "from": 0,
+   "count": 3,
+   "fps": 8,
+   "loop": true
+  }
+ }
+}

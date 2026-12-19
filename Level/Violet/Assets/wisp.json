@@ -1,0 +1,21 @@
+{
+ "frame_w": 12,
+ "frame_h": 12,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "float": {
+   "from": 0,
+   "count": 4,
+   "loop": true,
+   "fps": 10
+  }
+ },
+ "pivot": [
+  6,
+  6
+ ]
+}

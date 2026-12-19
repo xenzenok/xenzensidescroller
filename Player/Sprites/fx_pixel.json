@@ -1,0 +1,17 @@
+{
+ "frame_w": 2,
+ "frame_h": 2,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "pixel": {
+   "from": 0,
+   "count": 1,
+   "fps": 1,
+   "loop": false
+  }
+ }
+}

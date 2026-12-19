@@ -1,0 +1,53 @@
+{
+ "frame_w": 64,
+ "frame_h": 64,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "fly": {
+   "from": 0,
+   "count": 6,
+   "loop": true,
+   "fps": 8
+  },
+  "cast": {
+   "from": 6,
+   "count": 4,
+   "loop": false,
+   "durations": [
+    0.09,
+    0.09,
+    0.1,
+    0.2
+   ]
+  },
+  "hit": {
+   "from": 10,
+   "count": 2,
+   "loop": false,
+   "durations": [
+    0.08,
+    0.14
+   ]
+  },
+  "defeat": {
+   "from": 12,
+   "count": 5,
+   "loop": false,
+   "durations": [
+    0.1,
+    0.1,
+    0.11,
+    0.12,
+    0.2
+   ]
+  }
+ },
+ "pivot": [
+  32,
+  32
+ ]
+}

@@ -1,3 +1,6 @@
-[gd_scene format=3 uid="uid://27xpn7w7aj57"]
+[gd_scene format=3]
 
-[node name="Achievements" type="Node2D" unique_id=2012573637]
+[ext_resource type="Script" path="res://Main/Scripts/Achievements.gd" id="1_achievements"]
+
+[node name="Achievements" type="Control"]
+script = ExtResource("1_achievements")

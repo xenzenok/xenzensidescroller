@@ -1,0 +1,17 @@
+{
+ "frame_w": 7,
+ "frame_h": 7,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "twinkle": {
+   "from": 0,
+   "count": 4,
+   "fps": 10,
+   "loop": true
+  }
+ }
+}

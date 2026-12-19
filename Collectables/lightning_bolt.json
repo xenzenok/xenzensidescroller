@@ -1,0 +1,17 @@
+{
+ "frame_w": 16,
+ "frame_h": 24,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "zap": {
+   "from": 0,
+   "count": 4,
+   "fps": 12,
+   "loop": true
+  }
+ }
+}

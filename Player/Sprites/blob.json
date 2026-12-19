@@ -1,0 +1,136 @@
+{
+ "frame_w": 80,
+ "frame_h": 64,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "idle": {
+   "from": 0,
+   "count": 4,
+   "loop": true,
+   "fps": 6
+  },
+  "run": {
+   "from": 4,
+   "count": 6,
+   "loop": true,
+   "fps": 12
+  },
+  "jump": {
+   "from": 10,
+   "count": 2,
+   "loop": false,
+   "durations": [
+    0.09,
+    0.12
+   ]
+  },
+  "fall": {
+   "from": 12,
+   "count": 2,
+   "loop": true,
+   "fps": 8
+  },
+  "land": {
+   "from": 14,
+   "count": 2,
+   "loop": false,
+   "durations": [
+    0.06,
+    0.09
+   ]
+  },
+  "shoot_straight": {
+   "from": 16,
+   "count": 7,
+   "loop": false,
+   "durations": [
+    0.06,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.07
+   ],
+   "fire_frame": 2,
+   "muzzle": [
+    17.0,
+    -25.0
+   ]
+  },
+  "shoot_up": {
+   "from": 23,
+   "count": 7,
+   "loop": false,
+   "durations": [
+    0.06,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.07
+   ],
+   "fire_frame": 2,
+   "muzzle": [
+    16.2,
+    -27.6
+   ]
+  },
+  "shoot_down": {
+   "from": 30,
+   "count": 7,
+   "loop": false,
+   "durations": [
+    0.06,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.07
+   ],
+   "fire_frame": 2,
+   "muzzle": [
+    16.2,
+    -22.4
+   ]
+  },
+  "hurt": {
+   "from": 37,
+   "count": 2,
+   "loop": false,
+   "durations": [
+    0.09,
+    0.13
+   ]
+  },
+  "death": {
+   "from": 39,
+   "count": 6,
+   "loop": false,
+   "durations": [
+    0.09,
+    0.09,
+    0.09,
+    0.1,
+    0.1,
+    0.14
+   ]
+  },
+  "swim": {
+   "from": 45,
+   "count": 4,
+   "loop": true,
+   "fps": 8
+  }
+ },
+ "pivot": [
+  40,
+  56
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "frame_w": 64,
+ "frame_h": 20,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "idle": {
+   "from": 0,
+   "count": 1,
+   "loop": false,
+   "fps": 1
+  }
+ },
+ "pivot": [
+  32,
+  0
+ ]
+}

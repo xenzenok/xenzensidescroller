@@ -1,0 +1,17 @@
+{
+ "frame_w": 24,
+ "frame_h": 12,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "fly": {
+   "from": 0,
+   "count": 2,
+   "fps": 16,
+   "loop": true
+  }
+ }
+}

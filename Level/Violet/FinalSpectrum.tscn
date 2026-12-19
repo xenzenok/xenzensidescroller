@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Level/Violet/final_spectrum.gd" id="1_violet"]
+
+[node name="FinalSpectrum" type="Node2D"]
+script = ExtResource("1_violet")

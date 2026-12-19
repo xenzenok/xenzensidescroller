@@ -1,0 +1,21 @@
+{
+ "frame_w": 14,
+ "frame_h": 14,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "hover": {
+   "from": 0,
+   "count": 4,
+   "loop": true,
+   "fps": 10
+  }
+ },
+ "pivot": [
+  7,
+  7
+ ]
+}

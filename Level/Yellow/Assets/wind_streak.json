@@ -1,0 +1,17 @@
+{
+ "frame_w": 32,
+ "frame_h": 6,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "gust": {
+   "from": 0,
+   "count": 4,
+   "fps": 14,
+   "loop": true
+  }
+ }
+}

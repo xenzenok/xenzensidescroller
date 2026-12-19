@@ -1,0 +1,40 @@
+{
+ "frame_w": 128,
+ "frame_h": 96,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "idle": {
+   "from": 0,
+   "count": 4,
+   "loop": true,
+   "fps": 6
+  },
+  "hurt": {
+   "from": 4,
+   "count": 1,
+   "loop": false,
+   "durations": [
+    0.25
+   ]
+  },
+  "destroyed": {
+   "from": 5,
+   "count": 4,
+   "loop": false,
+   "durations": [
+    0.12,
+    0.14,
+    0.16,
+    0.4
+   ]
+  }
+ },
+ "pivot": [
+  64,
+  48
+ ]
+}

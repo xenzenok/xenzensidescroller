@@ -1,0 +1,17 @@
+{
+ "frame_w": 128,
+ "frame_h": 240,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "wall": {
+   "from": 0,
+   "count": 12,
+   "fps": 10,
+   "loop": true
+  }
+ }
+}

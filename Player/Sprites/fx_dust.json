@@ -1,0 +1,17 @@
+{
+ "frame_w": 12,
+ "frame_h": 12,
+ "scale": 1,
+ "offset": [
+  0,
+  0
+ ],
+ "anims": {
+  "dust": {
+   "from": 0,
+   "count": 4,
+   "fps": 12,
+   "loop": false
+  }
+ }
+}
